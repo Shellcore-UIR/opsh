@@ -29,9 +29,9 @@ UIR/ESIN — Systèmes d'Exploitation
 ```bash
 git clone https://github.com/Shellcore-UIR/opsh.git
 cd opsh
-chmod +x opsh
-python3 opsh              # mode interactif (REPL)
-python3 opsh script.opsh  # mode script
+chmod +x code/opsh
+python3 code/opsh              # mode interactif (REPL)
+python3 code/opsh script.opsh  # mode script
 ```
 
 ## Builtins
@@ -137,7 +137,7 @@ do
   n=$(expr $n + 1)
 done
 
-if test -f opsh
+if test -f code/opsh
   say le fichier existe
 else
   say introuvable
